@@ -1,0 +1,27 @@
+program to check spam
+count the number of status code in log.txt file (using substring)
+list out different methods provided by java url class with its uses
+WAP to extract url components
+Program to read data frorm url using open connection
+program to gert specific nime header fields and arbitraryheader fields
+request in client through http proxy
+
+program to display all header fields
+
+(url connection create response cache using cache request and cache response
+    response cache
+    catch request
+    catch response  
+)
+
+how to request in password protected url {
+    setDoInput
+    getDoInput
+    setDoOutput
+    getDoOutput
+    setAllowUserinteraction
+    get "         "
+    setUseCatch
+    get" "
+
+}

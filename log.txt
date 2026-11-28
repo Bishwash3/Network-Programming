@@ -1,0 +1,12 @@
+192.168.10.1 Get index.html HTTPS 200
+168.152.10.1 Get home.html HTTPS 404
+172.198.152.10 Get admin.html HTTPS 401
+172.198.152.10 Get admin.html HTTPS 401
+172.198.152.10 Get admin.html HTTPS 200
+192.168.10.1 Get login.html HTTPS 500
+168.152.10.1 Get profile.html HTTPS 404
+192.168.10.1 Get contact.html HTTPS 403
+172.198.152.10 Get dashboard.html HTTPS 503
+168.152.10.1 Get settings.html HTTPS 200
+172.198.152.10 Get admin.html HTTPS 401
+192.168.10.1 Get index.html HTTPS 200
