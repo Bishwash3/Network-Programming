@@ -20,8 +20,82 @@ how to request in password protected url {
     setDoOutput
     getDoOutput
     setAllowUserinteraction
-    get "         "
+    getAllowUserinteraction
     setUseCatch
-    get" "
+    getUseCatch
 
+ 1. DoInput: Used to read data from a URL or server.
+
+2. DoOutput: Used to send data to a URL or server.
+
+3. AllowUserInteraction: Used to allow user interaction during URL connection, such as authentication.
+
+4. UseCaches: Used to enable or disable the use of previously cached data.
 }
+
+
+http response code from 100-500{
+    100 - Information releated
+    200 - success code 
+    300 - relocaton and redirection
+    400 - client error code 
+    500 - server error
+}
+1. HTTP Response Codes (100–599)
+Code range	Category	Meaning
+100–199	Informational	Request received; processing continues.
+200–299	Success	Request successfully processed.
+300–399	Redirection	Further action or another URL is required.
+400–499	Client Error	Problem with the client's request.
+500–599	Server Error	Server failed to process a valid request.
+
+2. Important HTTP status codes with examples
+1xx – Informational
+- 100 Continue: Server received the initial request and client can continue.
+- 101 Switching Protocols: Server agrees to switch communication protocol.
+2xx – Success
+- 200 OK: Request successfully completed.
+- 201 Created: New resource successfully created.
+- 202 Accepted: Request accepted for processing.
+- 204 No Content: Request successful, but no response body is returned.
+3xx – Redirection
+- 301 Moved Permanently: Resource permanently moved to another URL.
+- 302 Found: Resource temporarily located at another URL.
+- 304 Not Modified: Cached resource can be reused.
+- 307 Temporary Redirect: Temporarily redirects while preserving the request method.
+4xx – Client Error
+- 400 Bad Request: Invalid request sent by the client.
+- 401 Unauthorized: Authentication is required or failed.
+- 403 Forbidden: Server refuses access.
+- 404 Not Found: Requested resource does not exist.
+- 405 Method Not Allowed: HTTP method is not supported for that resource.
+5xx – Server Error
+- 500 Internal Server Error: Unexpected server problem.
+- 501 Not Implemented: Server does not support the requested functionality.
+- 502 Bad Gateway: Invalid response received from another server.
+- 503 Service Unavailable: Server temporarily unavailable.
+- 504 Gateway Timeout: Another server did not respond in time.
+3. Easy way to remember for exams
+1xx
+Information – Processing
+
+
+2xx
+Success – Completed
+
+
+3xx
+Redirection – Move
+
+
+4xx
+Client Error – Request problem
+
+
+5xx
+Server Error – Server problem
+
+
+Note: The correct HTTP status code range is 100–599, not just 100–500.
+
+clientside socket and serverside socket implementation

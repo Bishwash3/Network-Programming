@@ -26,13 +26,13 @@ public class URLMethodsExample {
         URI uri = url.toURI();
         System.out.println("\ntoURI(): " + uri);
 
-        URL firstUrl = new URL("https://example.com/index.html");
-        URL secondUrl = new URL("https://example.com/index.html");
-        System.out.println("equals(): " + firstUrl.equals(secondUrl));
-        System.out.println("sameFile(): " + firstUrl.sameFile(secondUrl));
+        // URL firstUrl = new URL("https://example.com/index.html");
+        // URL secondUrl = new URL("https://example.com/index.html");
+        // System.out.println("equals(): " + firstUrl.equals(secondUrl));
+        // System.out.println("sameFile(): " + firstUrl.sameFile(secondUrl));
 
-        URLConnection connection = url.openConnection();
-        System.out.println("\nopenConnection(): " + connection.getClass().getSimpleName());
-        System.out.println("openConnection URL: " + connection.getURL());
+        // URLConnection connection = url.openConnection();
+        // System.out.println("\nopenConnection(): " + connection.getClass().getSimpleName());
+        // System.out.println("openConnection URL: " + connection.getURL());
     }
 }
