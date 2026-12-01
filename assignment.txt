@@ -99,3 +99,5 @@ Server Error – Server problem
 Note: The correct HTTP status code range is 100–599, not just 100–500.
 
 clientside socket and serverside socket implementation
+
+use socket to create server and client and bind them
